@@ -10,4 +10,4 @@ It's super effective!
 
 the wild 10MCOD-Matthew-LYSTER wiki fainted!
 
-                                                         DEAD END
+                                                    DEAD END
